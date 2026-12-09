@@ -44,6 +44,6 @@ Tom Hart is a profit advisor with 20 years inside marketing and creative agencie
 - Services (agency operations and profitability advisory): https://hartops.com/services/
 - Blog (field notes on agency profit and operations): https://hartops.com/blog/
 - VERA (console-first time-tracking product): https://getvera.site
-- VERA build log (manifesto behind the practice): https://getvera.site/blog
+- VERA Learn (labor efficiency ratio and the operating philosophy behind the practice): https://getvera.site/learn/
 - Podcast: *The Irreplaceable Professional* on YouTube, Spotify, and Apple Podcasts
 - Contact: form on https://hartops.com/#contact
