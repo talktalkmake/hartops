@@ -1,0 +1,268 @@
+<!doctype html>
+<!-- Built by tools/build-design-system.js. Edit that file, not this one. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design System — Hart Ops</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/img/hart-ops-logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/styles.css">
+<style>
+  /* styles.css leaves out values no class uses, so set them all here. */
+  :root { --color-cream: #E7E4D6; --color-ink: #2C2E27; --color-blue: #047AFF; --color-blue-text: #0059CC; --color-yellow: #ECF251; --color-spooky-mulder: #51FF2F; --color-orange: #FF9500; --color-dough: #E7E4D6; --color-butter: #FDFD96; --color-canary: #F5FF00; --color-navy: #0B3E9D; --font-heading: "Newsreader", Georgia, "Times New Roman", serif; --font-body: "PT Serif", Georgia, "Times New Roman", serif; --font-meta: "Roboto Condensed", system-ui, sans-serif; --font-ui: "Abel", system-ui, sans-serif; }
+  .ds { max-width: 1100px; margin: 0 auto; padding: 3.5rem 1.5rem; }
+  .ds code { font: 0.75rem/1.5 ui-monospace, Consolas, monospace; overflow-wrap: anywhere; color: var(--color-ink); opacity: .8; }
+  .ds ul { list-style: none; padding: 0; margin: 0; }
+  .ds-title { background: var(--color-canary); }
+  .ds-title .ds h1 { margin-bottom: .3em; }
+  .ds-title .ds p { max-width: 40em; margin: 0; }
+  .ds .ds-index-list { columns: 3 14rem; margin: 0 0 4rem; }
+  .ds-index-list a { color: var(--color-blue-text); text-decoration: none; }
+  .ds-index-list a:hover { text-decoration: underline; }
+  .ds > section { margin-bottom: 5rem; scroll-margin-top: 5.5rem; }
+  .ds > section > h2 { font-size: 2rem; border-bottom: 1px solid rgba(44,46,39,.15); padding-bottom: .4rem; margin-bottom: .6rem; }
+  .ds > section > h2 a { display: block; font: 0.75rem/2 ui-monospace, Consolas, monospace; letter-spacing: 0; color: var(--color-blue-text); text-decoration: none; }
+  .ds .ds-swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 1.5rem; }
+  .ds-swatches li, .ds-row > div { display: flex; flex-direction: column; font-size: .85rem; }
+  .ds-swatch { height: 6rem; border: 1px solid rgba(44,46,39,.15); border-radius: .375rem; margin-bottom: .5rem; }
+  .ds-row { display: grid; gap: .75rem 2rem; padding: 1.25rem 0; border-top: 1px solid rgba(44,46,39,.15); align-items: center; }
+  .ds-steps li { display: grid; grid-template-columns: 2rem 10rem 1fr; align-items: center; font-size: .85rem; }
+  .ds-steps i { display: block; height: .8rem; background: var(--color-blue); }
+  .ds-widths li { margin-bottom: 1rem; overflow: hidden; }
+  .ds-widths i { display: block; max-width: 100%; height: 1.25rem; background: var(--color-butter); border: 1px solid var(--color-ink); }
+  .ds-samples { display: grid; gap: 2rem; padding-left: 8px; }
+  .ds-box { height: 5rem; border: 1px solid var(--color-ink); background: #fff; margin-bottom: 1rem; }
+  .ds-grid2, .ds-grid3 { display: grid; gap: 1rem; }
+  .ds-panel { padding: 2rem; border: 1px solid rgba(44,46,39,.15); }
+  .ds-butter { background: var(--color-butter); }
+  .ds-frame { border: 1px solid rgba(44,46,39,.15); }
+  .ds-header { background: var(--color-canary); padding: 1rem; display: flex; justify-content: center; }
+  .ds-footer { padding: 2rem; display: flex; justify-content: space-between; gap: 1rem; }
+  .ds-card { display: grid; gap: .75rem; padding-bottom: 3rem; }
+  .ds-card h3 { margin: 0 0 .4em; }
+  .ds-index { font-family: var(--font-meta); font-weight: 500; letter-spacing: .08em; font-size: 2.25rem; line-height: 1; color: var(--color-blue); margin: 0; }
+  @media (min-width: 768px) {
+    .ds-row { grid-template-columns: 15rem 1fr; }
+    .ds-samples, .ds-grid3 { grid-template-columns: repeat(3, 1fr); }
+    .ds-grid2 { grid-template-columns: 1fr 1fr; }
+    .ds-card { grid-template-columns: 4.5rem 1fr; column-gap: 2.5rem; }
+    .ds-index { font-size: 2.75rem; }
+  }
+</style>
+</head>
+<body class="bg-white">
+<header class="ds-title"><div class="ds">
+<a href="/"><img src="/assets/img/hart-ops-logo.svg" alt="Hart Ops home" width="122" height="30"></a>
+<h1 class="text-4xl md:text-6xl mt-6">Design System</h1>
+<p class="text-lg md:text-xl">Every color, font, size and component on hartops.com. The numbers are permanent, and the Figma file uses the same ones.</p>
+</div></header>
+<main class="ds">
+<ul class="ds-index-list">
+<li><a href="#hc-001"><code>hc-001</code> Colors</a></li>
+<li><a href="#hc-002"><code>hc-002</code> Fonts</a></li>
+<li><a href="#hc-003"><code>hc-003</code> Text sizes</a></li>
+<li><a href="#hc-004"><code>hc-004</code> Spacing</a></li>
+<li><a href="#hc-005"><code>hc-005</code> Column widths</a></li>
+<li><a href="#hc-006"><code>hc-006</code> Corners and shadow</a></li>
+<li><a href="#hc-007"><code>hc-007</code> Section themes</a></li>
+<li><a href="#hc-008"><code>hc-008</code> Logo</a></li>
+<li><a href="#hc-009"><code>hc-009</code> Header</a></li>
+<li><a href="#hc-010"><code>hc-010</code> Footer</a></li>
+<li><a href="#hc-011"><code>hc-011</code> Button</a></li>
+<li><a href="#hc-012"><code>hc-012</code> Section heading</a></li>
+<li><a href="#hc-013"><code>hc-013</code> Testimonial</a></li>
+<li><a href="#hc-014"><code>hc-014</code> FAQ item</a></li>
+<li><a href="#hc-015"><code>hc-015</code> Timeline item</a></li>
+<li><a href="#hc-016"><code>hc-016</code> Labeled text</a></li>
+<li><a href="#hc-017"><code>hc-017</code> Article card</a></li>
+<li><a href="#hc-018"><code>hc-018</code> Form field</a></li>
+</ul>
+
+<section id="hc-001">
+<h2><a href="#hc-001">hc-001</a> Colors</h2>
+<p>The colors defined in the site code, and where each is used.</p>
+<ul class="ds-swatches"><li><div class="ds-swatch" style="background:#E7E4D6"></div>
+<strong>cream</strong><code>#E7E4D6</code><span>Page background on Services and Blog, and text on dark buttons</span></li>
+<li><div class="ds-swatch" style="background:#2C2E27"></div>
+<strong>ink</strong><code>#2C2E27</code><span>Body text, card borders, and buttons on navy</span></li>
+<li><div class="ds-swatch" style="background:#047AFF"></div>
+<strong>blue</strong><code>#047AFF</code><span>Timeline circles and article numbers</span></li>
+<li><div class="ds-swatch" style="background:#0059CC"></div>
+<strong>blue-text</strong><code>#0059CC</code><span>Text links. Use this, not blue, for small text</span></li>
+<li><div class="ds-swatch" style="background:#ECF251"></div>
+<strong>yellow</strong><code>#ECF251</code><span>Links on navy, and the outline on a selected form field</span></li>
+<li><div class="ds-swatch" style="background:#51FF2F"></div>
+<strong>spooky-mulder</strong><code>#51FF2F</code><span>Not used on the site</span></li>
+<li><div class="ds-swatch" style="background:#FF9500"></div>
+<strong>orange</strong><code>#FF9500</code><span>Not used on the site</span></li>
+<li><div class="ds-swatch" style="background:#E7E4D6"></div>
+<strong>dough</strong><code>#E7E4D6</code><span>Same value as cream. Used by the cream closing sections</span></li>
+<li><div class="ds-swatch" style="background:#FDFD96"></div>
+<strong>butter</strong><code>#FDFD96</code><span>The Philosophy section</span></li>
+<li><div class="ds-swatch" style="background:#F5FF00"></div>
+<strong>canary</strong><code>#F5FF00</code><span>Site header, and buttons on light sections</span></li>
+<li><div class="ds-swatch" style="background:#0B3E9D"></div>
+<strong>navy</strong><code>#0B3E9D</code><span>Dark sections, and buttons on cream closing sections</span></li></ul>
+</section>
+
+<section id="hc-002">
+<h2><a href="#hc-002">hc-002</a> Fonts</h2>
+<p>Four families, all served from this site.</p>
+<div class="ds-row"><div><strong>Newsreader</strong><code>--font-heading</code><span>Headings, FAQ questions and testimonials</span></div>
+<p style="font-family:&quot;Newsreader&quot;, Georgia, &quot;Times New Roman&quot;, serif;font-size:1.75rem;line-height:1.3;margin:0">Fix people and process leaks. 1234567890</p></div>
+<div class="ds-row"><div><strong>PT Serif</strong><code>--font-body</code><span>Body text, introductions, and the italic line above titles</span></div>
+<p style="font-family:&quot;PT Serif&quot;, Georgia, &quot;Times New Roman&quot;, serif;font-size:1.75rem;line-height:1.3;margin:0">Fix people and process leaks. 1234567890</p></div>
+<div class="ds-row"><div><strong>Roboto Condensed</strong><code>--font-meta</code><span>Buttons, labels, dates and the footer</span></div>
+<p style="font-family:&quot;Roboto Condensed&quot;, system-ui, sans-serif;font-size:1.75rem;line-height:1.3;margin:0">Fix people and process leaks. 1234567890</p></div>
+<div class="ds-row"><div><strong>Abel</strong><code>--font-ui</code><span>Photo captions and the word VERA</span></div>
+<p style="font-family:&quot;Abel&quot;, system-ui, sans-serif;font-size:1.75rem;line-height:1.3;margin:0">Fix people and process leaks. 1234567890</p></div>
+</section>
+
+<section id="hc-003">
+<h2><a href="#hc-003">hc-003</a> Text sizes</h2>
+<p>Resize the window to see the mobile sizes. They switch at 768px. Base text is 19px on desktop and 17px on mobile.</p>
+<div class="ds-row"><div><strong>Page title</strong><span>Services, Blog and articles</span><code>text-4xl md:text-6xl</code></div>
+<h3 class="text-4xl md:text-6xl" style="margin:0">Hire More Outsiders</h3></div>
+<div class="ds-row"><div><strong>Homepage title</strong><span>Homepage only</span><code>text-[2.6rem] md:text-[3rem]</code></div>
+<h3 class="text-[2.6rem] md:text-[3rem]" style="margin:0">Tom Hart, a Profit Advisor</h3></div>
+<div class="ds-row"><div><strong>Section title</strong><span>Most sections</span><code>text-[2rem] md:text-[2.3125rem]</code></div>
+<h3 class="text-[2rem] md:text-[2.3125rem]" style="margin:0">Fit Comes First</h3></div>
+<div class="ds-row"><div><strong>Small section title</strong><span>Philosophy and Results</span><code>text-[1.6rem] md:text-[2rem]</code></div>
+<h3 class="text-[1.6rem] md:text-[2rem]" style="margin:0">What You Can Expect</h3></div>
+<div class="ds-row"><div><strong>Article list title</strong><span>Blog index</span><code>text-2xl md:text-4xl</code></div>
+<h3 class="text-2xl md:text-4xl" style="margin:0">Hire More Outsiders</h3></div>
+<div class="ds-row"><div><strong>Step title</strong><span>Timeline</span><code>text-[1.4rem] md:text-[1.8rem]</code></div>
+<h3 class="text-[1.4rem] md:text-[1.8rem]" style="margin:0">You&rsquo;re Tired of Living This Way</h3></div>
+<div class="ds-row"><div><strong>Card title</strong><span>Recent writing</span><code>text-xl md:text-2xl</code></div>
+<h3 class="text-xl md:text-2xl" style="margin:0">Hire More Outsiders</h3></div>
+<div class="ds-row"><div><strong>Line above titles</strong><span>Every section</span><code>italic text-[1.5rem]</code></div>
+<p class="italic text-[1.5rem]" style="margin:0">The Offering</p></div>
+<div class="ds-row"><div><strong>Homepage introduction</strong><span>Homepage only</span><code>text-[1.15rem]</code></div>
+<p class="text-[1.15rem]" style="margin:0">Clients pay me to identify and fix people and process leaks.</p></div>
+<div class="ds-row"><div><strong>Page introduction</strong><span>Services, Blog and articles</span><code>text-lg md:text-xl</code></div>
+<p class="text-lg md:text-xl" style="margin:0">Clients pay me to identify and fix people and process leaks.</p></div>
+<div class="ds-row"><div><strong>Body</strong><span>Everything else</span><code>no class needed</code></div>
+<p class="" style="margin:0">Clients pay me to identify and fix people and process leaks.</p></div>
+<div class="ds-row"><div><strong>Date</strong><span>Articles and page labels</span><code>font-meta uppercase tracking-[0.06em] text-sm text-ink/70</code></div>
+<p class="font-meta uppercase tracking-[0.06em] text-sm text-ink/70" style="margin:0">30 September 2026</p></div>
+</section>
+
+<section id="hc-004">
+<h2><a href="#hc-004">hc-004</a> Spacing</h2>
+<p>Each step is a quarter of the base text size, shown as desktop / mobile. Sections use 22 or 24 above and below on desktop, and 14 or 16 on mobile.</p>
+<ul class="ds-steps"><li><code>1</code><span>4.75px / 4.25px</span><i style="width:0.25rem"></i></li>
+<li><code>2</code><span>9.5px / 8.5px</span><i style="width:0.5rem"></i></li>
+<li><code>3</code><span>14.25px / 12.75px</span><i style="width:0.75rem"></i></li>
+<li><code>4</code><span>19px / 17px</span><i style="width:1rem"></i></li>
+<li><code>5</code><span>23.75px / 21.25px</span><i style="width:1.25rem"></i></li>
+<li><code>6</code><span>28.5px / 25.5px</span><i style="width:1.5rem"></i></li>
+<li><code>7</code><span>33.25px / 29.75px</span><i style="width:1.75rem"></i></li>
+<li><code>8</code><span>38px / 34px</span><i style="width:2rem"></i></li>
+<li><code>10</code><span>47.5px / 42.5px</span><i style="width:2.5rem"></i></li>
+<li><code>12</code><span>57px / 51px</span><i style="width:3rem"></i></li>
+<li><code>14</code><span>66.5px / 59.5px</span><i style="width:3.5rem"></i></li>
+<li><code>15</code><span>71.25px / 63.75px</span><i style="width:3.75rem"></i></li>
+<li><code>16</code><span>76px / 68px</span><i style="width:4rem"></i></li>
+<li><code>20</code><span>95px / 85px</span><i style="width:5rem"></i></li>
+<li><code>22</code><span>104.5px / 93.5px</span><i style="width:5.5rem"></i></li>
+<li><code>24</code><span>114px / 102px</span><i style="width:6rem"></i></li></ul>
+</section>
+
+<section id="hc-005">
+<h2><a href="#hc-005">hc-005</a> Column widths</h2>
+<p>Content sits centered in one of these widths. Bars are to scale with each other.</p>
+<ul class="ds-widths"><li><span><strong>1400px</strong> Homepage hero, Philosophy and footer</span><i style="width:100.0%"></i></li>
+<li><span><strong>1100px</strong> Services hero and blog index</span><i style="width:78.6%"></i></li>
+<li><span><strong>760px</strong> Most sections</span><i style="width:54.3%"></i></li>
+<li><span><strong>68ch</strong> Articles, about 68 characters a line</span><i style="width:49.2%"></i></li>
+<li><span><strong>420px</strong> Homepage portrait</span><i style="width:30.0%"></i></li></ul>
+</section>
+
+<section id="hc-006">
+<h2><a href="#hc-006">hc-006</a> Corners and shadow</h2>
+<p>Cards and fields are slightly rounded, buttons fully. Shadows are hard, never blurred.</p>
+<div class="ds-samples"><div><div class="ds-box rounded-md"></div><code>rounded-md</code></div><div><div class="ds-box" style="border-radius:999px"></div><code>.btn</code></div><div><div class="ds-box rounded-md shadow-[-8px_8px_0px_0px_rgba(0,0,0,.25)]"></div><code>shadow-[-8px_8px_0px_0px_rgba(0,0,0,.25)]</code></div></div>
+</section>
+
+<section id="hc-007">
+<h2><a href="#hc-007">hc-007</a> Section themes</h2>
+<p>Every section is one solid color, and the theme sets its text and button colors.</p>
+<div class="ds-grid2"><div class="ds-panel bg-white"><h3 class="text-[1.6rem] md:text-[2rem]">White</h3><p>The homepage, and the top of every page</p><a class="btn" href="#hc-007">Get in Touch</a></div>
+<div class="ds-panel ds-butter"><h3 class="text-[1.6rem] md:text-[2rem]">Butter</h3><p>Philosophy only</p><a class="btn" href="#hc-007">Get in Touch</a></div>
+<div class="ds-panel theme-dark"><h3 class="text-[1.6rem] md:text-[2rem]">Navy</h3><p>Results and Contact. Links turn yellow</p><a class="btn" href="#hc-007">Get in Touch</a></div>
+<div class="ds-panel theme-mid"><h3 class="text-[1.6rem] md:text-[2rem]">Cream</h3><p>Closing calls to action. Services and Blog use cream behind everything</p><a class="btn" href="#hc-007">Get in Touch</a></div></div>
+</section>
+
+<section id="hc-008">
+<h2><a href="#hc-008">hc-008</a> Logo</h2>
+<p>Dark ink only. 30px tall in the header.</p>
+<img src="/assets/img/hart-ops-logo.svg" alt="Hart Ops" width="244" height="60">
+</section>
+
+<section id="hc-009">
+<h2><a href="#hc-009">hc-009</a> Header</h2>
+<p>Stays at the top while the page scrolls, and holds only the logo.</p>
+<div class="ds-frame"><div class="ds-header"><img src="/assets/img/hart-ops-logo.svg" alt="" width="122" height="30"></div></div>
+</section>
+
+<section id="hc-010">
+<h2><a href="#hc-010">hc-010</a> Footer</h2>
+<p>Takes the page background. The homepage version adds more links and a privacy note.</p>
+<div class="ds-frame"><div class="ds-footer font-meta text-[0.9rem] tracking-[0.03em]"><span>&copy; Tom Hart</span><span class="uppercase">Home &nbsp; Blog</span></div></div>
+</section>
+
+<section id="hc-011">
+<h2><a href="#hc-011">hc-011</a> Button</h2>
+<p>Hover over one to see the ring draw in. Colors follow the section theme.</p>
+<div class="ds-grid3"><div class="ds-panel bg-white"><a class="btn" href="#hc-011">On light</a></div><div class="ds-panel theme-dark"><a class="btn" href="#hc-011">On navy</a></div><div class="ds-panel theme-mid"><a class="btn" href="#hc-011">On cream</a></div></div>
+</section>
+
+<section id="hc-012">
+<h2><a href="#hc-012">hc-012</a> Section heading</h2>
+<p>An italic line, then the title. Opens almost every section.</p>
+<div class="ds-grid2"><div class="ds-panel bg-white"><p class="italic text-[1.5rem] m-0">The Offering</p>
+<h3 class="text-[2rem] md:text-[2.3125rem]">Fit Comes First</h3></div><div class="ds-panel theme-dark"><p class="italic text-[1.5rem] m-0">Say Hello</p>
+<h3 class="text-[2rem] md:text-[2.3125rem]">Drop-Ins Welcome</h3></div></div>
+</section>
+
+<section id="hc-013">
+<h2><a href="#hc-013">hc-013</a> Testimonial</h2>
+<p>Used on navy sections.</p>
+<div class="ds-panel theme-dark"><figure class="m-0 p-7 bg-white border rounded-md shadow-[-8px_8px_0px_0px_rgba(0,0,0,.25)]" style="color:#2B2C29"><blockquote class="m-0 font-heading italic text-2xl"><p class="m-0">A client testimonial goes here, in their own words.</p></blockquote><figcaption class="font-meta uppercase tracking-[0.05em] text-[0.95rem] mt-4">Name, role and company</figcaption></figure></div>
+</section>
+
+<section id="hc-014">
+<h2><a href="#hc-014">hc-014</a> FAQ item</h2>
+<p>Select a question to open it.</p>
+<details class="px-6 py-4 mb-4 bg-white border rounded-md"><summary class="font-heading text-2xl">What does a Profit Advisor actually do?</summary><p class="mt-4 mb-0">The answer goes here, in a short paragraph.</p></details><details class="px-6 py-4 mb-4 bg-white border rounded-md" open><summary class="font-heading text-2xl">How do we start?</summary><p class="mt-4 mb-0">The answer goes here, in a short paragraph.</p></details>
+</section>
+
+<section id="hc-015">
+<h2><a href="#hc-015">hc-015</a> Timeline item</h2>
+<p>Numbers itself. The last step has no line under it.</p>
+<ol class="timeline-list"><li><h3 class="m-0 mb-1 text-[1.4rem] md:text-[1.8rem]">You&rsquo;re Tired of Living This Way</h3><p class="m-0">Two or three lines explaining this step.</p></li><li><h3 class="m-0 mb-1 text-[1.4rem] md:text-[1.8rem]">The Next Step</h3><p class="m-0">Two or three lines explaining this step.</p></li></ol>
+</section>
+
+<section id="hc-016">
+<h2><a href="#hc-016">hc-016</a> Labeled text</h2>
+<p>The 12 principles in Philosophy, and the introduction to each result.</p>
+<p class="m-0"><strong class="font-meta font-medium uppercase tracking-wide">Command by Intent</strong><br>Your people need to know how to make decisions without you in the room</p>
+</section>
+
+<section id="hc-017">
+<h2><a href="#hc-017">hc-017</a> Article card</h2>
+<p>Numbered on the homepage. Larger, with a Read link, on the blog.</p>
+<div class="ds-card"><p class="ds-index">01</p><div><p class="font-meta uppercase tracking-[0.06em] text-sm text-ink/70 m-0">30 September 2026</p><h3 class="text-xl md:text-2xl">Hire More Outsiders</h3><p class="m-0">One or two sentences summing up the article.</p></div></div>
+<article class="border-t border-ink/15 py-8 md:py-10"><p class="font-meta uppercase tracking-[0.06em] text-sm text-ink/70 mb-2">30 September 2026</p><h3 class="text-2xl md:text-4xl mb-3">Hire More Outsiders</h3><p>One or two sentences summing up the article.</p><a class="inline-block font-meta uppercase tracking-[2px] text-sm text-blue-text no-underline hover:underline" href="#hc-017">Read &rarr;</a></article>
+</section>
+
+<section id="hc-018">
+<h2><a href="#hc-018">hc-018</a> Form field</h2>
+<p>On navy only. Select the field to see its yellow outline.</p>
+<div class="ds-panel theme-dark"><label class="field-label" for="ds-email">Your email</label><div class="relative offset z-0"><input class="z-50 relative input-field" id="ds-email" type="email" autocomplete="off" placeholder="sam@exampleco.com"></div></div>
+</section>
+</main>
+</body>
+</html>

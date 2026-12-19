@@ -123,6 +123,16 @@ You do **not** rebuild any CSS for a new post — post styling comes from the `.
 
 > Note: the home page footer does not yet link to this blog (kept the home page untouched on purpose). Add a `/blog/` link to the footer in `index.html` whenever you want it surfaced.
 
+## Design system page
+
+`design-system/index.html` shows every color, font, size and component on the site. It is marked `noindex` and nothing links to it. Colors and fonts come from `@theme` in `src/input.css`. After changing those, or a component, run:
+
+```sh
+node tools/build-design-system.js
+```
+
+Commit the rebuilt page with your change. Section numbers (`hc-001`…) are permanent and match the Hart Ops Figma file: never reuse or renumber one.
+
 ## Hosting
 
 GitHub Pages, served from `main` branch root. Custom domain `hartops.com` configured via:
