@@ -46,9 +46,9 @@
   }
   .recent-writing-cta { margin-top: 3rem; margin-bottom: 0; }
   @media (min-width: 768px) { .recent-writing-cta { margin-top: 4rem; } }
-  .book-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 2rem 0; }
-  .book-row img { display: block; width: 100%; height: auto; aspect-ratio: 104 / 158; object-fit: cover; border: 1px solid rgba(44, 46, 39, 0.18); }
-  @media (min-width: 640px) { .book-row { grid-template-columns: repeat(6, 1fr); } }
+  .book-row { display: flex; gap: 1rem; margin: 2rem 0; overflow: hidden; }
+  .book-row img { flex: none; display: block; width: calc((100% - 2rem) / 2.5); height: auto; aspect-ratio: 104 / 158; object-fit: cover; border: 1px solid rgba(44, 46, 39, 0.18); }
+  @media (min-width: 640px) { .book-row img { width: calc((100% - 5rem) / 5.5); } }
 </style>
 
 <script type="application/ld+json">
