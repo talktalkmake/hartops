@@ -46,6 +46,9 @@
   }
   .recent-writing-cta { margin-top: 3rem; margin-bottom: 0; }
   @media (min-width: 768px) { .recent-writing-cta { margin-top: 4rem; } }
+  .book-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 2rem 0; }
+  .book-row img { display: block; width: 100%; height: auto; aspect-ratio: 104 / 158; object-fit: cover; border: 1px solid rgba(44, 46, 39, 0.18); }
+  @media (min-width: 640px) { .book-row { grid-template-columns: repeat(6, 1fr); } }
 </style>
 
 <script type="application/ld+json">
@@ -315,6 +318,23 @@
         <!-- /BUILD:LATEST_POSTS -->
       </ol>
       <p class="recent-writing-cta"><a class="btn" href="/blog/">All Field Notes</a></p>
+    </div>
+  </section>
+
+  <section class="theme-mid px-6 md:px-8 py-14 md:py-22" id="books">
+    <div class="mx-auto max-w-[760px]">
+      <p class="italic text-[1.5rem] m-0">For Project Managers</p>
+      <h2 class="text-[2rem] md:text-[2.3125rem]">Books I Recommend</h2>
+      <p>I tell most project managers the same thing: read more. Here are 18 books, and which ones to start with. None of them is about project plans. They’re about people, decisions and money, which is most of the job.</p>
+      <a class="book-row" href="/books/" tabindex="-1" aria-hidden="true">
+        <img src="/assets/img/books/blink.jpg" alt="" width="104" height="158" loading="lazy" decoding="async">
+        <img src="/assets/img/books/fearless-organization.jpg" alt="" width="104" height="158" loading="lazy" decoding="async">
+        <img src="/assets/img/books/leadership-and-the-new-science.jpg" alt="" width="104" height="158" loading="lazy" decoding="async">
+        <img src="/assets/img/books/moneyball.jpg" alt="" width="104" height="158" loading="lazy" decoding="async">
+        <img src="/assets/img/books/never-split-the-difference.jpg" alt="" width="104" height="158" loading="lazy" decoding="async">
+        <img src="/assets/img/books/simple-complexity.jpg" alt="" width="104" height="158" loading="lazy" decoding="async">
+      </a>
+      <p class="mb-0"><a class="btn" href="/books/">&rarr; See the books</a></p>
     </div>
   </section>
 
