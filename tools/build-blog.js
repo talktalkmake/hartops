@@ -273,6 +273,7 @@ function sitemap(posts) {
 	const rows = [
 		url(`${SITE}/`, '2026-05-25'),
 		url(`${SITE}/services/`, '2026-09-06'),
+		url(`${SITE}/books/`, '2026-12-24'),
 		url(`${SITE}/blog/`, latest),
 		...posts.map(p => url(`${SITE}/blog/${p.slug}/`, p.date)),
 	]

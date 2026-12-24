@@ -1,0 +1,72 @@
+/* The books page (/books/). Plain CSS, not part of the Tailwind build: colors and
+   fonts come from the tokens in /styles.css. Approved drawing: Figma, page
+   "hartops.com". Wide layouts split 2:1 with a 40px gap. */
+
+.books-page,
+.books-footer > div { max-width: 1264px; margin: 0 auto; padding: 0 32px; }
+.books-page h1,
+.books-page h2,
+.books-page p { margin: 0; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.books-hero { padding: 80px 0 56px; }
+.books-hero h1,
+.books-hero p { max-width: calc((100% - 40px) * 2 / 3); }
+.books-hero h1 { font-size: 56px; margin-bottom: 20px; }
+.books-hero p { font-size: 20px; line-height: 31px; }
+
+.books-section { padding: 0 0 80px; }
+.books-first { border-top: 1px solid rgb(44 46 39 / .18); padding: 56px 0 64px; }
+.books-eyebrow { font-style: italic; font-size: 24px; line-height: 37px; }
+.books-section h2 { font-size: 36px; margin-bottom: 40px; }
+.books-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px 40px; }
+
+.book { display: flex; gap: 20px; height: 100%; color: inherit; text-decoration: none; }
+.book-cover { flex: none; width: 104px; height: 158px; object-fit: cover; border: 1px solid rgb(44 46 39 / .18); }
+.book-text { flex: 1; min-width: 0; }
+.book-title,
+.book-author,
+.book-why { display: block; }
+.book-title { font-family: var(--font-heading); font-size: 22px; line-height: 1.15; letter-spacing: -.02em; color: #000; margin-bottom: 6px; }
+.book-author { font-family: var(--font-meta); font-size: 14px; line-height: 20px; letter-spacing: .03em; color: #5c5e57; margin-bottom: 10px; }
+.book-why { font-size: 16px; line-height: 24px; }
+.book:hover .book-title,
+.book:focus-visible .book-title { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.book:focus-visible { outline: 2px solid var(--color-navy); outline-offset: 6px; }
+
+.signup { display: grid; grid-template-columns: 2fr 1fr; gap: 40px; align-items: center; background: var(--color-navy); color: #fff; border-radius: 6px; padding: 40px; margin-bottom: 80px; }
+.signup > * { min-width: 0; }
+.signup h2 { color: #fff; font-size: 36px; margin-bottom: 10px; }
+.signup > div p { font-size: 17px; line-height: 26px; }
+.signup input { display: block; width: 100%; height: 52px; padding: 0 16px; border: 0; border-radius: 6px; background: #fff; color: #000; font-family: var(--font-body); font-size: 16px; }
+.signup input::placeholder { color: #6b6d66; opacity: 1; }
+.signup input:focus-visible { outline: 2px solid var(--color-canary); outline-offset: 2px; }
+.signup-actions { display: flex; flex-direction: row-reverse; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-top: 16px; }
+.signup-actions p { font-size: 14px; line-height: 22px; color: #dbe4f7; }
+.signup .btn { --btn-ring: #fff; color: #000; font-size: 16px; line-height: 24px; padding: 14px 26px; white-space: nowrap; }
+.signup .btn:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
+.books-footer { border-top: 1px solid rgb(44 46 39 / .18); padding: 32px 0; font-family: var(--font-meta); font-size: 15px; }
+.books-footer > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; }
+.books-footer p,
+.books-footer ul { margin: 0; }
+.books-footer ul { display: flex; flex-wrap: wrap; gap: 8px 20px; list-style: none; padding: 0; text-transform: uppercase; }
+.books-footer #privacy { flex: 0 0 100%; font-family: var(--font-body); font-size: 14px; line-height: 21px; color: #5c5e57; }
+
+@media (max-width: 1099px) {
+  .books-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .signup { grid-template-columns: 1fr; gap: 24px; }
+}
+
+@media (max-width: 767px) {
+  .books-page,
+  .books-footer > div { padding: 0 24px; }
+  .books-hero { padding: 48px 0 40px; }
+  .books-hero h1,
+  .books-hero p { max-width: none; }
+  .books-hero h1 { font-size: 40px; }
+  .books-first { padding-bottom: 48px; }
+  .books-list { grid-template-columns: 1fr; gap: 32px; }
+  .signup { padding: 28px 24px; margin-bottom: 48px; }
+  .signup-actions { flex-direction: column; align-items: stretch; }
+}

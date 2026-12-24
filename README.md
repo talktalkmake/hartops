@@ -133,6 +133,12 @@ node tools/build-design-system.js
 
 Commit the rebuilt page with your change. Section numbers (`hc-001`…) are permanent and match the Hart Ops Figma file: never reuse or renumber one.
 
+## Books page
+
+`books/index.html` is the reading list at `hartops.com/books/`. It uses the site's `styles.css` for the header, buttons, colors and fonts, plus its own plain `books/books.css`, so it needs no build. Covers are in `assets/img/books/`. Books are alphabetical by title within each section, ignoring a leading "The". Each book is one link to its Goodreads page.
+
+**Email sign-up.** The form posts straight to [Kit](https://kit.com), which stores the list, sends the confirmation email and handles unsubscribes. Nothing is stored here and no Kit script runs on the page. To connect it, create a form in Kit, then replace `KIT_FORM_ID` in `books/index.html` with that form's number. **The page must not be published while `KIT_FORM_ID` is still in it.** If the provider changes, update the privacy notes in `books/index.html` and `index.html`.
+
 ## Hosting
 
 GitHub Pages, served from `main` branch root. Custom domain `hartops.com` configured via:
@@ -144,6 +150,6 @@ HTTPS is provided automatically by GitHub Pages once DNS resolves.
 
 ## What this site doesn't have, on purpose
 
-No analytics, no cookies, no tracking pixels, no newsletter signup, no booking integration, no auth, no CMS, no `package.json`, no `node_modules`. (The blog — see above — is plain static HTML built from Markdown, in keeping with all of that.)
+No analytics, no cookies, no tracking pixels, no booking integration, no auth, no CMS, no `package.json`, no `node_modules`. (The blog — see above — is plain static HTML built from Markdown, in keeping with all of that.)
 
 If you want analytics later, [Plausible](https://plausible.io) is the recommended add — it's cookie-free, so no cookie banner is needed.
