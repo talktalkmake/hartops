@@ -149,14 +149,14 @@
       <h2 id="signup-title">Get the short version</h2>
       <p>I’ve spent 20 years inside agencies. Sign up for my emails and I’ll share what these books, and that experience, taught me about managing projects. I’ll also tell you about Level One, my course for project managers.</p>
     </div>
-    <!-- BEFORE PUBLISHING: replace KIT_FORM_ID with the number of the Kit form (see README, "Books page"). -->
-    <form action="https://app.kit.com/forms/KIT_FORM_ID/subscriptions" method="post">
+    <form id="signup-form" action="https://app.kit.com/forms/10378669/subscriptions" method="post">
       <label class="visually-hidden" for="signup-email">Your email address</label>
       <input id="signup-email" type="email" name="email_address" placeholder="Your email address" autocomplete="email" required>
       <div class="signup-actions">
         <button class="btn" type="submit">Sign me up</button>
         <p>Unsubscribe any time.</p>
       </div>
+      <p id="signup-status" class="signup-status" role="status"></p>
     </form>
   </section>
 
@@ -281,5 +281,6 @@
 </footer>
 
 <script src="/script.js" defer></script>
+<script src="/books/books.js" defer></script>
 </body>
 </html>

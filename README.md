@@ -137,7 +137,7 @@ Commit the rebuilt page with your change. Section numbers (`hc-001`…) are perm
 
 `books/index.html` is the reading list at `hartops.com/books/`. It uses the site's `styles.css` for the header, buttons, colors and fonts, plus its own plain `books/books.css`, so it needs no build. Covers are in `assets/img/books/`. Books are alphabetical by title within each section, ignoring a leading "The". Each book is one link to its Goodreads page.
 
-**Email sign-up.** The form posts straight to [Kit](https://kit.com), which stores the list, sends the confirmation email and handles unsubscribes. Nothing is stored here and no Kit script runs on the page. To connect it, create a form in Kit, then replace `KIT_FORM_ID` in `books/index.html` with that form's number. **The page must not be published while `KIT_FORM_ID` is still in it.** If the provider changes, update the privacy notes in `books/index.html` and `index.html`.
+**Email sign-up.** The form posts to [Kit](https://kit.com) (form number `10378669`, embed id `0c270a56ad`), which stores the list, sends the confirmation email and handles unsubscribes. `books/books.js` sends it and shows the answer on the page; without that script the form still works and opens Kit's own page. Nothing is stored here and Kit's script isn't loaded. To use another Kit form, change the number in `books/index.html`. If the provider changes, update the privacy notes in `books/index.html` and `index.html`.
 
 ## Hosting
 
